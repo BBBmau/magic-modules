@@ -23,7 +23,7 @@ references:
   api: https://cloud.google.com/apigee/docs/reference/apis/apihub/rest/v1/projects.locations.addons
 docs:
 id_format: 'projects/{{project}}/locations/{{location}}/addons/{{addon_id}}'
-base_url: 'projects/{{project}}/locations/{{location}}/addons/{{addon_id}}'
+base_url: 'projects/{{project}}/locations/{{location}}/addons'
 self_link: 'projects/{{project}}/locations/{{location}}/addons/{{addon_id}}'
 create_url: 'projects/{{project}}/locations/{{location}}/addons/{{addon_id}}:manageConfig'
 update_url: 'projects/{{project}}/locations/{{location}}/addons/{{addon_id}}:manageConfig'
@@ -37,6 +37,7 @@ timeouts:
   update_minutes: 60
   delete_minutes: 20
 exclude_delete: true
+generate_list_resource: true
 mutex: 'addons/{{project}}/{{location}}/{{addon_id}}'
 async:
   type: OpAsync
