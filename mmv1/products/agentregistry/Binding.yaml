@@ -34,6 +34,7 @@ async:
   result:
     resource_inside_response: false
 autogen_async: true
+generate_list_resource: true
 samples:
   - name: agent_registry_binding_basic
     primary_resource_id: default
